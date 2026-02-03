@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 💜</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Dancing+Script:wght@600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="book-container">
+        <!-- Page 1: Opening -->
+        <section id="page1" class="page active">
+            <div class="content-wrapper centered">
+                <div class="floating-hearts-bg"></div>
+                <h1 class="fade-in-text">Hey you… <br>I made something just for you 💜</h1>
+                <button class="btn-primary" onclick="turnPage(1, 2)">Turn the page 📖</button>
+            </div>
+        </section>
+
+        <!-- Page 2: The Question -->
+        <section id="page2" class="page hidden">
+            <div class="content-wrapper">
+                <div class="paper-texture"></div>
+                <p class="story-text">“In every story, there’s a moment that changes everything…”</p>
+                <h2 class="main-question">Will you be my Valentine? 💜</h2>
+
+                <div class="buttons-container">
+                    <button id="yesBtn" class="btn-yes" onclick="handleYes()">Yes 💕</button>
+                    <button id="noBtn" class="btn-no" onclick="handleNo()">No 😔</button>
+                </div>
+
+                <div class="footer-text">Page 1 of 1</div>
+            </div>
+        </section>
+
+        <!-- Page 3: Final Scene -->
+        <section id="page3" class="page hidden">
+            <div class="content-wrapper centered">
+                <h1 class="celebrate-text">Yayyy 💜<br><span class="subtitle">You just made my favourite story even
+                        better.</span></h1>
+
+                <div id="flower-container"></div>
+
+                <p class="final-message">“Thank you for being my calm, my chaos, and my favourite chapter.”</p>
+
+                <div class="chapter-end">Chapter One: Us 💜</div>
+                <div class="to-be-continued">To be continued…</div>
+
+                <div id="petals-container"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Audio (Optional) - Using a free romantic placeholder or leaving generic structure -->
+    <!-- Note: Autoplay policies block audio effectively without user interaction. 
+         We will trigger play on the first user interaction (First button click) -->
+    <audio id="bgMusic" loop>
+        <source src="until_i_found_u.mp3"
+            type="">
+        <!-- Fallback or empty if link dies -->
+    </audio>
+    <button id="musicToggle" class="music-btn hidden" onclick="toggleMusic()">🎵</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
